@@ -1,0 +1,436 @@
+
+
+/* ベース（スマホ） */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f8f6f4;
+
+
+
+}
+
+section {
+  padding: 100px 10px;
+  text-align: center;
+}
+
+.fv {
+  padding: 40px 10px;
+  background: #f7f1ff;
+ box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+border-radius: 16px;
+}
+
+.fv h1 {
+ margin-top: 70px;
+    margin-bottom: 16px;
+ font-size:28px;
+    font-weight: 600;
+  color: rgb(20, 20, 20);
+}
+
+
+.fv p {
+  font-size: 18px; 
+color: rgb(5, 5, 5);
+  margin-bottom: 24px;
+}
+
+
+.fv a  {
+   display: inline-block;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  font-size: 19px;
+ background: linear-gradient(135deg, #c58fff, #a855f7);
+  color: #fff;
+  padding: 24px 30px;
+  border-radius: 999px;
+  font-weight: bold;
+  box-shadow: 0 10px 25px rgba(168,85,247,0.4);
+
+ transform: translateY(-3px);
+}
+
+
+.worries{
+background-color: #fcfcfc;
+  border-left: 4px solid #bd86f0;
+  padding-left: 80px 24px;
+margin-bottom: 5px;
+  background: linear-gradient(180deg, #ffffff 0%, #f9f7ff 100%);
+
+}
+.worries h2 {
+color: rgb(0, 0, 0);
+padding: 10px 16px;
+font-size: 28px;
+
+}
+.worries li {
+  font-size: 18px;
+  margin-bottom: 16px;
+color: rgb(12, 12, 12);
+}
+
+.solution {
+  background-color: #fffbfb;
+  box-shadow: 0 8px 24px rgba(183, 1, 255, 0.08);
+  border-radius: 5px;
+padding: 32px 24px;
+  background: linear-gradient(180deg, #fffcfc 0%, #faf8ff 100%);
+}
+
+.solution h2 {
+  margin-top: 1px;  
+  font-size: 24px;
+ padding: 20px 16px;
+margin-bottom: 20px;
+}
+
+.solution-items p {
+font-size: 24px;
+}
+
+.solution-items
+{
+  background: #fcf9f9;
+  padding: 50px 16px;
+  border-radius: 16px;
+  box-shadow: 0 20px 20px rgba(0,0,0,0.08);
+margin-bottom: 30px;
+}
+
+
+
+
+
+
+.aboutus {
+   background: linear-gradient(180deg, #ffffff 0%, #f7f5fc 100%);
+padding-bottom: 30px;
+  }
+
+
+.aboutus  h3 {
+  font-size: 28px;
+font-weight: 500px;
+}
+ 
+.aboutus p {
+  padding: 10px;
+  font-size: 19px;
+ margin-bottom: 24px;
+  font-weight: 300px;
+ 
+  line-height: 1.5;
+}
+
+
+
+
+
+.results {
+  background-color: #ffffff;
+  box-shadow: 0 8px 24px rgba(252, 245, 255, 0.04);
+  border-radius: 5px;
+
+}
+
+.results h2 {
+  font-size: 26px;
+margin-bottom: 20px;
+}
+
+
+
+.results .note {
+  font-size: 18px;
+  color: #e91e1e;
+  margin-bottom: 30px;
+}
+
+.result-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.before, .after {
+  width: 140px;
+  height: 190px;
+  background-color: #c2bcbc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.price {
+ font-size: 19px;
+  background-color: #fffbfb;
+  border-radius: 5px;
+  padding:  60px 24px;
+  background: linear-gradient(180deg, #ffffff 0%, #faf8ff 100%);
+}
+
+
+.price li {
+font-size: 18px;
+
+}
+
+
+.warning {
+
+  border-left: 4px solid #bd86f0;
+  padding-left: 16px;
+  box-shadow: 0 8px 24px rgba(117, 6, 221, 0.04);
+  border-radius: 5px;
+  padding:  60px 24px;
+  background: linear-gradient(180deg, #ffffff 0%, #fcf9ff 100%);
+}
+
+
+.warning li {
+font-size: 17px;
+ margin-bottom: 16px;
+
+}
+
+.warning h3 {
+  margin-top: 20px;  
+  font-size: 20px;
+}
+
+.shop-info {
+   background-color: #fcf9f9;
+  box-shadow: 0 8px 24px rgba(117, 6, 221, 0.04);
+  border-radius: 5px;
+  padding: 32px 24px;
+background: linear-gradient(180deg, #ffffff 0%, #fdfcff 100%);
+padding-bottom: 30px;
+}
+
+
+.shop-info h2 {
+font-size: 30px;
+}
+
+.shop-info p {
+  font-size: 18px;
+line-height: 13px;
+font-weight: 500;
+
+
+}
+
+
+
+.cta-last {
+  background-color: #fcf9f9;
+  box-shadow: 0 8px 24px rgba(117, 6, 221, 0.04);
+  border-radius: 5px;
+  padding: 32px 24px;
+background: linear-gradient(180deg, #ffffff 0%, #f6f2fc 100%);
+}
+
+.cta-last p {
+  font-size: 18px;
+padding-left: 20px;
+  line-height: 1.6;
+}
+
+.cta-last h3 {
+  margin-bottom: 50px;
+margin-top: 10px;
+font-size: 20px;
+}
+
+
+
+.worries,
+.solution,
+.aboutus,
+.results,
+.price,
+.warning,
+.shop-info
+,.cta-last {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 40px 20px;
+  margin: 40px 16px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.06);
+
+}
+
+
+
+
+
+p {
+  margin-top: 10px;
+
+}
+
+
+
+
+
+.item p {
+padding: 10px 20px;
+font-size: 18px;
+  list-style-position: inside;
+  padding: 5px;
+  margin-bottom: 20px;
+}
+
+
+.btn {
+   display: inline-block;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  font-size: 19px;
+ background: linear-gradient(135deg, #c58fff, #b273ee);
+  color: #fff;
+  padding: 20px 29px;
+  border-radius: 999px;
+  font-weight: bold;
+  box-shadow: 0 5px 30px rgba(168,85,247,0.4);
+ letter-spacing: 0.04em;
+}
+
+
+
+
+
+ul {
+  list-style-position: inside;
+  padding: 0;
+  margin: 0;
+}
+
+h2 {font-weight: 600;}
+
+p, li { font-weight: 500; color: #272626; }
+
+
+
+
+
+
+
+
+
+
+
+/* PCだけ変更 */
+@media (min-width: 769px) {
+  .fv h1 {
+    font-size: 50px;
+    color: rgb(25, 25, 26);
+  }
+
+.fv p {
+  font-size: 23px;
+}
+  .btn {
+   display: inline-block;
+  margin: 30px;
+  font-size: 25px;
+  padding: 20px 20px;
+background: #fff;
+border: 3px solid #7706e0;
+color: #7e07ec;
+  text-decoration: none;
+box-shadow: 0 5px 10px rgba(231, 12, 12, 0.15);
+  border-radius: 200px;
+} 
+
+.worries h2 {
+  margin-top: 10px; 
+font-size: 33px;
+}
+
+.worries li {
+  font-size: 22px;
+}
+
+.solution h2 {
+  font-size: 33px;
+}
+
+.solution-items h3 {
+  font-size: 25px;
+}
+
+.solution-items p {  
+  font-size: 22px;
+}
+
+.results h2 {
+  font-size: 33px;
+}
+
+.results .note  {
+  font-size: 22px;
+} 
+
+.result-box {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.before, .after {
+  width: 200px;
+  height: 260px;
+  background-color: #c2bcbc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+font-size: 20px;
+}
+
+.price h2 {
+  font-size: 33px;
+}
+
+.price li { 
+  font-size: 22px;
+}
+
+.price-note {
+font-size: 25px;
+}
+
+.warning h2 {
+  font-size: 33px;
+}
+
+.warning li {
+  font-size: 22px;
+}
+
+.warning h3 {
+  font-size: 25px;
+}
+
+.cta-last h2 {
+  font-size: 33px;
+}
+
+
+.cta-last p {
+  font-size: 24px;
+padding: 20px 20px;
+
+
+}
+
+
+  
+}
+
